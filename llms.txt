@@ -1,0 +1,7 @@
+# 一人一本 One Person, One Book
+> 30 分鐘訪談，變成一頁網頁書。每本書八格：代表作、經歷、學歷、難關、現在做什麼、能給什麼、想認識誰、我相信什麼。手機一頁看完，用來交換技能與資源。
+
+- 首頁（書牆）：https://onebook8boxes.github.io/
+- 隱私：https://onebook8boxes.github.io/privacy.html
+- YouTube：https://www.youtube.com/@onebook8boxes
+書架上標「範例」的書是虛構人物，用來示範格式。

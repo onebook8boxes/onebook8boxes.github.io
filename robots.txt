@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://onebook8boxes.github.io/sitemap.xml
