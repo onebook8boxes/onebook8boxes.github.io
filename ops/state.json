@@ -1,0 +1,198 @@
+{
+ "project": "一人一本",
+ "site": "https://onebook8boxes.github.io/",
+ "channel": "UCEpEm8Vpy7QHMEE-QMGd2gw",
+ "counter_site": "onebook",
+ "counter_whitelist": "待加",
+ "goal": {
+  "final": "2027-01-31 前 100 本真人的書（含代訪）；最終要有金流",
+  "traffic_gate": "網站與 YT 每天各 ≥1,000 連續 7 天，或單片 ≥10,000"
+ },
+ "videos": [
+  {
+   "d": "2026-12-18",
+   "id": "FJuhYilYgBM",
+   "url": "https://youtube.com/shorts/FJuhYilYgBM",
+   "topic": "退休採購",
+   "style_note": "第 1 支（黃底）",
+   "music": "Coffee Stains",
+   "views_24h": null,
+   "views_7d": null,
+   "views": {
+    "2026-12-21": 446
+   },
+   "chose_pct": 15.5,
+   "avg_view_pct": 60,
+   "avg_view_sec": 9,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "d": "2026-12-21",
+   "id": "-RfFx6Q_Jio",
+   "url": "https://youtube.com/shorts/-RfFx6Q_Jio",
+   "topic": "退休老師",
+   "bg": "F 敘事插畫（教室）",
+   "style_note": "第0秒痛點＋履歷1.4秒變八格＋31.8% 數字＋提問框",
+   "sec": 15,
+   "music": "Summer Smile",
+   "views_24h": null,
+   "views_7d": null,
+   "article": "a/retired-teacher.html",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "手機驗證未做，等創辦人提供號碼"
+     },
+     {
+      "n": 7,
+      "why": "排程無人值守，未停留 10 分鐘互動；無留言可回"
+     }
+    ]
+   },
+   "music_status": "已儲存，看到「編輯的影片正在處理中」"
+  }
+ ],
+ "articles": [
+  {
+   "d": "2026-12-21",
+   "url": "https://onebook8boxes.github.io/a/retired-teacher.html",
+   "title": "退休老師可以做什麼？除了代課，還有 3 件事可能變現",
+   "kw": "退休老師可以做什麼／退休老師可以代課嗎",
+   "short": "-RfFx6Q_Jio",
+   "impr": null,
+   "clicks": null,
+   "pos": null,
+   "tag": "⚪ 新文章",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "退休老師最值錢的不是會上課，而是讓人從不會變會；賣結果（單元補強、把專家變一堂課、陪新手老師）不賣診斷",
+    "killed": [
+     {
+      "idea": "會計（Grok 提、ChatGPT 第2輪改推）",
+      "why": "報稅與記帳代理受記帳士法／會計師資格限制；Google 自動完成『退休會計』無建議，搜尋量低"
+     },
+     {
+      "idea": "業務（Gemini）",
+      "why": "經驗綁產業人脈，跨界難賣；搜尋問句弱"
+     },
+     {
+      "idea": "老師賣『學習診斷』原版",
+      "why": "Gemini：付費者要結果不要被貼標籤 → 改成賣結果"
+     }
+    ],
+    "score": {
+     "原創": 8,
+     "可查證": 8,
+     "有人搜": 9,
+     "能追蹤": 7
+    },
+    "search_evidence": "Google 自動完成：退休老師可以代課嗎、退休老師代課限制、退休老師代課日薪",
+    "note": "Grok 第 2 輪回答未顯示完整（只讀到開頭），以 2 輪 3 家的第 1 輪＋ChatGPT、Gemini 第 2 輪為準"
+   },
+   "index_req": "12/21 送出要求建立索引 → 單日配額已滿，12/22 再送"
+  }
+ ],
+ "metrics": {
+  "2026-12-21": {
+   "asof": "2026-12-21 01:40 台北",
+   "gsc": {
+    "impr_28d": 1,
+    "clicks_28d": 0,
+    "pos": 2,
+    "data_to": "2026-12-18"
+   },
+   "sitemap": "12/21 已重新提交（已成功提交 Sitemap），之前 12/18 起無法擷取",
+   "yt": {
+    "subs": 1,
+    "videos": 1,
+    "total_views": 446,
+    "top": {
+     "id": "FJuhYilYgBM",
+     "views": 446
+    },
+    "comments": 0
+   },
+   "site_visits": null,
+   "site_visits_note": "站名 onebook 計數片段 12/21 安裝，後端白名單待加"
+  }
+ },
+ "interactions": {
+  "2026-12-21": {
+   "yt_comments": 0,
+   "site": "網站無後端回報管道（書只存在訪客裝置）"
+  }
+ },
+ "music_used": [
+  {
+   "d": "2026-12-18",
+   "v": "FJuhYilYgBM",
+   "m": "Coffee Stains"
+  },
+  {
+   "d": "2026-12-21",
+   "v": "-RfFx6Q_Jio",
+   "m": "Summer Smile",
+   "style": "輕快器樂（同 Coffee Stains 風格）"
+  }
+ ],
+ "music_missing": 0,
+ "bgtest": [
+  {
+   "d": "2026-12-21",
+   "v": "-RfFx6Q_Jio",
+   "type": "F",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null
+  }
+ ],
+ "queue": [
+  {
+   "type": "要求建立索引",
+   "url": "https://onebook8boxes.github.io/a/retired-teacher.html",
+   "why": "12/21 配額滿"
+  }
+ ],
+ "run": {
+  "2026-12-21": "成功：文章＋Shorts＋音樂（Summer Smile）"
+ },
+ "log": [
+  {
+   "d": "2026-12-21",
+   "done": [
+    "建立 ops/state.json",
+    "文章 a/retired-teacher.html",
+    "Shorts -RfFx6Q_Jio",
+    "index/privacy 加造訪計數 onebook",
+    "音樂 Summer Smile 已儲存",
+    "sitemap 重新提交"
+   ],
+   "stuck": [
+    "要求建立索引：Search Console 單日配額已滿（bin@ 帳號共用）"
+   ],
+   "next": [
+    "首頁加文章入口（目前只靠 sitemap、llms、影片說明）",
+    "計數白名單加 onebook"
+   ],
+   "fix": [
+    "第1支選擇觀看比例 15.5%、平均觀看 60%：第 0 秒改成問句＋插畫場景，看能否提高"
+   ]
+  }
+ ]
+}
