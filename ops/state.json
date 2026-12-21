@@ -20,7 +20,8 @@
    "views_7d": null,
    "views": {
     "2026-12-21": 446,
-    "2026-12-21 12:05": 446
+    "2026-12-21 12:05": 446,
+    "2026-12-22": 443
    },
    "chose_pct": 15.5,
    "avg_view_pct": 60,
@@ -64,9 +65,11 @@
    },
    "music_status": "已儲存，看到「編輯的影片正在處理中」",
    "views": {
-    "2026-12-21 12:05": 1
+    "2026-12-21 12:05": 1,
+    "2026-12-22": 0
    },
-   "music_check_1221_noon": "編輯器音訊列已無歌名（處理完成後合併），波形為連續音樂，原片只有 3 聲音效，判定已加"
+   "music_check_1221_noon": "編輯器音訊列已無歌名（處理完成後合併），波形為連續音樂，原片只有 3 聲音效，判定已加",
+   "music_check_1222": "編輯器音訊列為連續波形（已合併），判定已有音樂"
   },
   {
    "d": "2026-12-21",
@@ -77,7 +80,7 @@
    "style_note": "第0秒「全職媽媽 履歷寫空白？」＋1.2秒履歷翻成八格＋3年9個月、82萬、1/3 數字＋提問框",
    "sec": 15,
    "music": "Spring In My Step",
-   "views_24h": null,
+   "views_24h": 117,
    "views_7d": null,
    "article": "a/full-time-mom.html",
    "lang": "中文（台灣）",
@@ -104,8 +107,51 @@
      }
     ]
    },
+   "music_status": "12/21 那次沒存到：12/22 05:5x 編輯器只剩 3 聲音效 → 重新加 Spring In My Step、儲存，看到「編輯的影片正在處理中」",
+   "note": "12:00 這一趟新做；凌晨 -RfFx6Q_Jio 依總則 V5.5 不算當天",
+   "views": {
+    "2026-12-22": 107
+   },
+   "chose_pct": 11.7
+  },
+  {
+   "d": "2026-12-22",
+   "id": "8lmjllL6LhQ",
+   "url": "https://youtube.com/shorts/8lmjllL6LhQ",
+   "topic": "離開醫院的護理師",
+   "bg": "D 手機畫面操作（履歷→八格→數字→紅線→紅線外 3 件）",
+   "style_note": "第0秒「護理師離職 只能轉業務？」＋1.3秒履歷變八格＋11.7 萬、4 件、罰 6 千–3 萬＋提問框",
+   "sec": 15,
+   "music": "Sunny Travel",
    "music_status": "已儲存，看到「編輯的影片正在處理中」",
-   "note": "12:00 這一趟新做；凌晨 -RfFx6Q_Jio 依總則 V5.5 不算當天"
+   "views_24h": null,
+   "views_7d": null,
+   "article": "a/nurse-after-hospital.html",
+   "lang": "中文（台灣）",
+   "tags": [
+    "護理師離職後可以做什麼",
+    "護理師轉職",
+    "護理師執業登記",
+    "二度就業",
+    "一人一本"
+   ],
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "排程無人值守，上片後未停留 10 分鐘互動；頻道無留言可回"
+     }
+    ]
+   },
+   "note": "題目第1點：標題用搜尋問句，Google 自動完成未另查"
   }
  ],
  "articles": [
@@ -224,6 +270,69 @@
      "年齡別註明不是追蹤同一批人"
     ]
    }
+  },
+  {
+   "d": "2026-12-22",
+   "url": "https://onebook8boxes.github.io/a/nurse-after-hospital.html",
+   "title": "護理師離職後可以做什麼？沒有執業登記，4 件事不能做、3 件事可以換",
+   "kw": "護理師離職後可以做什麼／護理師轉職／護理師執業登記",
+   "short": "8lmjllL6LhQ",
+   "impr": null,
+   "clicks": null,
+   "pos": null,
+   "tag": "⚪ 新文章",
+   "indexnow": "2026-12-22",
+   "index_req": "12/22 單日配額已滿（同帳號共用），待送",
+   "debate": {
+    "d": "2026-12-22",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "有證沒執登的護理師，護理人員法第 24 條 4 件事不能做（違反第 8 條罰 6 千–3 萬）；能換的不是證照，是『把複雜的事寫清楚』：醫材／健康 App 審流程（對公司不對病人）、交班與紀錄寫法課（不教臨床判斷）、陪診行政（不解讀）",
+    "killed": [
+     {
+      "idea": "把看診文件整理成家屬問題清單（Claude 第1版①）",
+      "why": "三家第2輪都指出最可能落入第24條護理評估／護理指導；排序篩選本身就是判讀 → 改成純行政陪診"
+     },
+     {
+      "idea": "標題『4 件事不能收錢做』",
+      "why": "ChatGPT：法律限制的是執業，不是收費 → 改『不能做』"
+     },
+     {
+      "idea": "技能是冷凍資產（Grok）",
+      "why": "只講限制、沒有可交換的事，併入紅線段"
+     }
+    ],
+    "score": {
+     "ChatGPT": {
+      "原創": 8,
+      "可查證": 8,
+      "有人搜": 9,
+      "能追蹤": 7
+     },
+     "Gemini": {
+      "原創": 6,
+      "可查證": 7,
+      "有人搜": 5,
+      "能追蹤": 4
+     },
+     "Grok": {
+      "原創": 8,
+      "可查證": 9,
+      "有人搜": 7,
+      "能追蹤": 6
+     }
+    },
+    "follow": "彈性執登 2026-01 暫緩（25 家地方公會 22 家疑慮），重啟就寫續篇",
+    "sources": [
+     "https://www.worldjournal.com/wj/story/121221/9722571",
+     "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020166",
+     "https://udn.com/news/story/7266/9242690"
+    ]
+   }
   }
  ],
  "metrics": {
@@ -277,6 +386,37 @@
    },
    "site_visits": null,
    "site_visits_note": "共用計數白名單仍沒有 onebook（待加），讀不到"
+  },
+  "2026-12-22": {
+   "asof": "2026-12-22 05:50–06:40 台北",
+   "gsc": {
+    "impr_28d": 1,
+    "clicks_28d": 0,
+    "pos": 2,
+    "data_to": "2026-12-19"
+   },
+   "sitemap": "/sitemap.xml 12/21 重送，仍無法擷取、上次讀取時間空白（未滿 3 天不重送）",
+   "index": "retired-teacher 網址審查：未編入（Google 無法辨識的網址）；要求建立索引 → 超過單日配額",
+   "yt": {
+    "subs": 1,
+    "videos": 4,
+    "views_by_video": {
+     "FJuhYilYgBM": 443,
+     "-RfFx6Q_Jio": 0,
+     "lSYP5WYHIok": 107,
+     "8lmjllL6LhQ": 0
+    },
+    "total_views": 550,
+    "top": {
+     "id": "FJuhYilYgBM",
+     "views": 443
+    },
+    "comments": 0,
+    "lSYP5WYHIok_chose_pct": 11.7,
+    "avg_view_pct_latest": "資料不足"
+   },
+   "site_visits": null,
+   "site_visits_note": "共用計數白名單仍沒有 onebook（待加）"
   }
  },
  "interactions": {
@@ -308,6 +448,12 @@
    "v": "lSYP5WYHIok",
    "m": "Spring In My Step",
    "style": "輕快器樂"
+  },
+  {
+   "d": "2026-12-22",
+   "v": "8lmjllL6LhQ",
+   "t": "Sunny Travel",
+   "style": "輕快原聲"
   }
  ],
  "music_missing": 0,
@@ -334,18 +480,24 @@
  "queue": [
   {
    "type": "要求建立索引",
-   "url": "https://onebook8boxes.github.io/a/retired-teacher.html",
-   "why": "12/21 配額滿"
+   "url": "https://onebook8boxes.github.io/a/nurse-after-hospital.html",
+   "why": "12/22 配額滿"
   },
   {
    "type": "要求建立索引",
    "url": "https://onebook8boxes.github.io/a/full-time-mom.html",
-   "why": "12/21 中午配額滿"
+   "why": "12/22 配額滿"
+  },
+  {
+   "type": "要求建立索引",
+   "url": "https://onebook8boxes.github.io/a/retired-teacher.html",
+   "why": "12/22 配額滿"
   }
  ],
  "run": {
   "2026-12-21": "成功：文章＋Shorts＋音樂（Summer Smile）",
-  "2026-12-21 12:00": "成功：文章 full-time-mom＋Shorts lSYP5WYHIok＋音樂 Spring In My Step（已看到處理中）"
+  "2026-12-21 12:00": "成功：文章 full-time-mom＋Shorts lSYP5WYHIok＋音樂 Spring In My Step（已看到處理中）",
+  "2026-12-22": "成功：文章 nurse-after-hospital＋Shorts 8lmjllL6LhQ＋音樂 Sunny Travel（處理中）；另補 lSYP5WYHIok 音樂（12/21 沒存到）"
  },
  "log": [
   {
@@ -392,6 +544,31 @@
    ],
    "fix": [
     "-RfFx6Q_Jio 上片 10 小時只有 1 次觀看，第1支 48 小時 67 次：新片第0秒改成問句＋插畫，看 72 小時選擇觀看率再比"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "done": [
+    "互動：YT 留言 0",
+    "數字：GSC 28 天曝光 1 點擊 0（資料到 12/19）、訂閱 1、各片 443/0/107",
+    "補音樂 lSYP5WYHIok（12/21 儲存沒生效）",
+    "辯論 3 家 2 輪 → 護理師執登紅線＋紅線外 3 件",
+    "文章 a/nurse-after-hospital.html＋sitemap＋llms，SHA-256 一致",
+    "Shorts 8lmjllL6LhQ（D 手機畫面、中文台灣、5 標籤、非兒童）",
+    "音樂 Sunny Travel",
+    "IndexNow 1 個網址"
+   ],
+   "stuck": [
+    "要求建立索引：單日配額已滿",
+    "計數白名單沒有 onebook"
+   ],
+   "next": [
+    "12/23 送 3 篇要求建立索引",
+    "第 2 天確認 lSYP5WYHIok、8lmjllL6LhQ 編輯器音訊列有歌名"
+   ],
+   "fix": [
+    "全職媽媽 15 小時 107 次、退休老師 0 次：『離開職場』題比『退休』題起量快 → 先往轉職／離職題靠",
+    "全職媽媽選擇觀看 11.7%（第 1 支 15.5%）：第 0 秒問句＋插畫沒提高，今天換 D 手機畫面測"
    ]
   }
  ]
