@@ -19,7 +19,8 @@
    "views_24h": null,
    "views_7d": null,
    "views": {
-    "2026-12-21": 446
+    "2026-12-21": 446,
+    "2026-12-21 12:05": 446
    },
    "chose_pct": 15.5,
    "avg_view_pct": 60,
@@ -61,7 +62,50 @@
      }
     ]
    },
-   "music_status": "已儲存，看到「編輯的影片正在處理中」"
+   "music_status": "已儲存，看到「編輯的影片正在處理中」",
+   "views": {
+    "2026-12-21 12:05": 1
+   },
+   "music_check_1221_noon": "編輯器音訊列已無歌名（處理完成後合併），波形為連續音樂，原片只有 3 聲音效，判定已加"
+  },
+  {
+   "d": "2026-12-21",
+   "id": "lSYP5WYHIok",
+   "url": "https://youtube.com/shorts/lSYP5WYHIok",
+   "topic": "全職媽媽",
+   "bg": "F 敘事插畫（夜晚客廳）",
+   "style_note": "第0秒「全職媽媽 履歷寫空白？」＋1.2秒履歷翻成八格＋3年9個月、82萬、1/3 數字＋提問框",
+   "sec": 15,
+   "music": "Spring In My Step",
+   "views_24h": null,
+   "views_7d": null,
+   "article": "a/full-time-mom.html",
+   "lang": "中文（台灣）",
+   "tags": [
+    "全職媽媽",
+    "二度就業",
+    "全職媽媽可以做的工作",
+    "全職媽媽在家工作",
+    "一人一本"
+   ],
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "排程無人值守，上片後未停留 10 分鐘互動；頻道無留言可回"
+     }
+    ]
+   },
+   "music_status": "已儲存，看到「編輯的影片正在處理中」",
+   "note": "12:00 這一趟新做；凌晨 -RfFx6Q_Jio 依總則 V5.5 不算當天"
   }
  ],
  "articles": [
@@ -107,7 +151,79 @@
     "search_evidence": "Google 自動完成：退休老師可以代課嗎、退休老師代課限制、退休老師代課日薪",
     "note": "Grok 第 2 輪回答未顯示完整（只讀到開頭），以 2 輪 3 家的第 1 輪＋ChatGPT、Gemini 第 2 輪為準"
    },
-   "index_req": "12/21 送出要求建立索引 → 單日配額已滿，12/22 再送"
+   "index_req": "12/21 送出要求建立索引 → 單日配額已滿，12/22 再送",
+   "indexnow": "2026-12-21"
+  },
+  {
+   "d": "2026-12-21",
+   "url": "https://onebook8boxes.github.io/a/full-time-mom.html",
+   "title": "全職媽媽可以做的工作有哪些？3 件事可能變現，不是寫履歷",
+   "kw": "全職媽媽可以做的工作／全職媽媽在家工作",
+   "short": "lSYP5WYHIok",
+   "impr": null,
+   "clicks": null,
+   "pos": null,
+   "tag": "⚪ 新文章",
+   "indexnow": "2026-12-21",
+   "index_req": "12/21 12:3x 送出 → 超過單日配額，12/22 再送",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 3,
+    "idea": "在地情報在 LINE 群組是免費的，不賣情報；能交換的是『跑過一次的流程』：新手家庭清單陪跑（不代簽、不碰個資）、家庭採購預算表、在地小店每週兩個上午的短時段協調",
+    "killed": [
+     {
+      "idea": "家庭管理寫成履歷（三家第1輪都提）",
+      "why": "三家第2輪都承認已很多人寫過（104 職場力等）"
+     },
+     {
+      "idea": "賣在地家長情報（Claude 提）",
+      "why": "LINE 群免費、醫療與安親推薦有糾紛風險 → 改成賣流程與清單"
+     },
+     {
+      "idea": "年輕組復職較快所以短空窗先做微型協調（Grok）",
+      "why": "年齡組是橫斷面不是追蹤，因果不成立，只當參考"
+     },
+     {
+      "idea": "跨年齡層育兒交接包（Gemini）",
+      "why": "沒有付費證據"
+     }
+    ],
+    "score": {
+     "ChatGPT": [
+      9,
+      9,
+      8,
+      8
+     ],
+     "Gemini": [
+      7,
+      8,
+      8,
+      6
+     ],
+     "Grok": [
+      7,
+      8,
+      9,
+      6
+     ],
+     "order": "原創,可查證,有人搜,能追蹤"
+    },
+    "search_evidence": "Google 自動完成：全職媽媽可以做的工作、全職媽媽在家工作、全職媽媽找工作",
+    "sources": [
+     "https://statdb.mol.gov.tw/html/woman/113/113genan05.pdf"
+    ],
+    "fixes": [
+     "『最值錢』改成『可能變現』",
+     "代辦改成清單與模擬演練、不碰個資",
+     "年齡別註明不是追蹤同一批人"
+    ]
+   }
   }
  ],
  "metrics": {
@@ -132,12 +248,47 @@
    },
    "site_visits": null,
    "site_visits_note": "站名 onebook 計數片段 12/21 安裝，後端白名單待加"
+  },
+  "2026-12-21 12:00": {
+   "asof": "2026-12-21 12:10 台北",
+   "gsc": {
+    "impr_28d": 1,
+    "clicks_28d": 0,
+    "pos": 2,
+    "data_to": "2026-12-19"
+   },
+   "sitemap": "Google：/sitemap.xml 12/18 起無法擷取（超過 3 天）→ 12/21 12:0x 重新提交 sitemap.xml，顯示已成功提交；另發現凌晨誤送一筆 /sitemap.xmlsitemap.xml（無法擷取，不刪）",
+   "yt": {
+    "subs": 1,
+    "videos": 3,
+    "total_views_28d": 446,
+    "top": {
+     "id": "FJuhYilYgBM",
+     "views": 446,
+     "chose_pct": 15.5
+    },
+    "views_by_video": {
+     "FJuhYilYgBM": 446,
+     "-RfFx6Q_Jio": 1,
+     "lSYP5WYHIok": 0
+    },
+    "comments": 0,
+    "avg_view_pct_latest": "未讀到"
+   },
+   "site_visits": null,
+   "site_visits_note": "共用計數白名單仍沒有 onebook（待加），讀不到"
   }
  },
  "interactions": {
   "2026-12-21": {
    "yt_comments": 0,
    "site": "網站無後端回報管道（書只存在訪客裝置）"
+  },
+  "2026-12-21 12:00": {
+   "yt_comments": 0,
+   "yt_checked": "Studio 留言（未回覆）0 則",
+   "site": "網站沒有後端回報管道",
+   "counter": "未加白名單"
   }
  },
  "music_used": [
@@ -151,6 +302,12 @@
    "v": "-RfFx6Q_Jio",
    "m": "Summer Smile",
    "style": "輕快器樂（同 Coffee Stains 風格）"
+  },
+  {
+   "d": "2026-12-21",
+   "v": "lSYP5WYHIok",
+   "m": "Spring In My Step",
+   "style": "輕快器樂"
   }
  ],
  "music_missing": 0,
@@ -163,6 +320,15 @@
    "chose": null,
    "avgpct": null,
    "views": null
+  },
+  {
+   "d": "2026-12-21",
+   "v": "lSYP5WYHIok",
+   "type": "F",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null
   }
  ],
  "queue": [
@@ -170,10 +336,16 @@
    "type": "要求建立索引",
    "url": "https://onebook8boxes.github.io/a/retired-teacher.html",
    "why": "12/21 配額滿"
+  },
+  {
+   "type": "要求建立索引",
+   "url": "https://onebook8boxes.github.io/a/full-time-mom.html",
+   "why": "12/21 中午配額滿"
   }
  ],
  "run": {
-  "2026-12-21": "成功：文章＋Shorts＋音樂（Summer Smile）"
+  "2026-12-21": "成功：文章＋Shorts＋音樂（Summer Smile）",
+  "2026-12-21 12:00": "成功：文章 full-time-mom＋Shorts lSYP5WYHIok＋音樂 Spring In My Step（已看到處理中）"
  },
  "log": [
   {
@@ -196,6 +368,30 @@
    ],
    "fix": [
     "第1支選擇觀看比例 15.5%、平均觀看 60%：第 0 秒改成問句＋插畫場景，看能否提高"
+   ]
+  },
+  {
+   "d": "2026-12-21 12:00",
+   "done": [
+    "互動：YT 留言 0",
+    "數字：GSC 28 天曝光 1 點擊 0（資料到 12/19）、訂閱 1",
+    "sitemap.xml 重送（12/18 起無法擷取）",
+    "辯論 3 家 3 輪 → 全職媽媽『跑過一次的流程』",
+    "文章 a/full-time-mom.html＋sitemap＋llms，SHA-256 比對一致",
+    "Shorts lSYP5WYHIok（中文台灣、5 標籤、非兒童、未用 AI）",
+    "音樂 Spring In My Step",
+    "IndexNow 送 2 個網址（full-time-mom、retired-teacher）"
+   ],
+   "stuck": [
+    "要求建立索引：單日配額已滿",
+    "造訪計數白名單沒有 onebook"
+   ],
+   "next": [
+    "首頁加文章入口（首頁是 JS 產生，屬版面改動，先做單機版給創辦人看）",
+    "12/22 送兩篇要求建立索引"
+   ],
+   "fix": [
+    "-RfFx6Q_Jio 上片 10 小時只有 1 次觀看，第1支 48 小時 67 次：新片第0秒改成問句＋插畫，看 72 小時選擇觀看率再比"
    ]
   }
  ]
