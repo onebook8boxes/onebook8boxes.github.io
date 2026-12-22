@@ -9,3 +9,9 @@
 - 文章｜空服員離職後可以做什麼？不是只有飯店：紅線外 3 件事可能變現：https://onebook8boxes.github.io/a/flight-attendant-after-leaving.html
 - YouTube：https://www.youtube.com/@onebook8boxes
 書架上標「範例」的書是虛構人物，用來示範格式。
+
+- [張原賓](https://onebook8boxes.github.io/author.html): 一人一本的內容負責人張原賓：製造業現場 10 年、待過 5 個國家。這一頁說明他是誰、本站內容怎麼整理、發現錯誤怎麼回報。
+
+## Related sites (same editor)
+- [每天 1% 的 AI 複利](https://opsprooflab.github.io/zh.html): AI 做簡報免費課
+- [ButtonCode](https://button-code.github.io/): Tailwind buttons with short codes
