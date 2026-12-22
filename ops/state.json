@@ -22,7 +22,8 @@
     "2026-12-21": 446,
     "2026-12-21 12:05": 446,
     "2026-12-22": 443,
-    "2026-12-22 14:00": 444
+    "2026-12-22 14:00": 444,
+    "2026-12-22 15:00": 444
    },
    "chose_pct": 15.5,
    "avg_view_pct": 60,
@@ -68,7 +69,8 @@
    "views": {
     "2026-12-21 12:05": 1,
     "2026-12-22": 0,
-    "2026-12-22 14:00": 0
+    "2026-12-22 14:00": 0,
+    "2026-12-22 15:00": 1
    },
    "music_check_1221_noon": "編輯器音訊列已無歌名（處理完成後合併），波形為連續音樂，原片只有 3 聲音效，判定已加",
    "music_check_1222": "編輯器音訊列為連續波形（已合併），判定已有音樂"
@@ -113,7 +115,8 @@
    "note": "12:00 這一趟新做；凌晨 -RfFx6Q_Jio 依總則 V5.5 不算當天",
    "views": {
     "2026-12-22": 107,
-    "2026-12-22 14:00": 228
+    "2026-12-22 14:00": 228,
+    "2026-12-22 15:00": 228
    },
    "chose_pct": 14.0,
    "music_check_1222_noon": "編輯器音訊列為連續波形（已合併，無歌名顯示），原片只有 3 聲音效，判定 Spring In My Step 已生效"
@@ -157,7 +160,8 @@
    },
    "note": "題目第1點：標題用搜尋問句，Google 自動完成未另查",
    "views": {
-    "2026-12-22 14:00": 90
+    "2026-12-22 14:00": 90,
+    "2026-12-22 15:00": 92
    },
    "chose_pct": 7.8,
    "avg_view_pct": 71,
@@ -173,7 +177,9 @@
    "sec": 15,
    "music": "My Dog Is Happy",
    "music_status": "已儲存，看到「編輯的影片正在處理中」",
-   "views": {},
+   "views": {
+    "2026-12-22 15:00": 17
+   },
    "views_24h": null,
    "views_7d": null,
    "article": "a/flight-attendant-after-leaving.html",
@@ -427,7 +433,7 @@
     "note": "Gemini 第一次 Enter 沒送出，改按送出鈕"
    },
    "indexnow": null,
-   "index_req": "待送（新頁）"
+   "index_req": "12/22 15:00 網址檢查顯示「已要求建立索引」"
   }
  ],
  "metrics": {
@@ -550,6 +556,30 @@
    },
    "site_visits": null,
    "site_visits_note": "共用計數白名單仍沒有 onebook（待加）"
+  },
+  "2026-12-22 15:00": {
+   "asof": "2026-12-22 15:05 台北",
+   "gsc": "未重讀（14:00 已讀：28 天曝光 1、點擊 0，資料到 12/20）",
+   "yt": {
+    "subs": null,
+    "subs_note": "未重讀（14:00 為 1）",
+    "videos": 5,
+    "views_by_video": {
+     "FJuhYilYgBM": 444,
+     "-RfFx6Q_Jio": 1,
+     "lSYP5WYHIok": 228,
+     "8lmjllL6LhQ": 92,
+     "zc03OyDDSe4": 17
+    },
+    "total_views": 782,
+    "top": {
+     "id": "FJuhYilYgBM",
+     "views": 444
+    },
+    "comments": 0
+   },
+   "site_visits": null,
+   "site_visits_note": "共用計數白名單仍沒有 onebook（待加）"
   }
  },
  "interactions": {
@@ -640,18 +670,13 @@
    "views": null
   }
  ],
- "queue": [
-  {
-   "type": "要求建立索引",
-   "url": "https://onebook8boxes.github.io/a/flight-attendant-after-leaving.html",
-   "why": "新頁，上線後送"
-  }
- ],
+ "queue": [],
  "run": {
   "2026-12-21": "成功：文章＋Shorts＋音樂（Summer Smile）",
   "2026-12-21 12:00": "成功：文章 full-time-mom＋Shorts lSYP5WYHIok＋音樂 Spring In My Step（已看到處理中）",
   "2026-12-22": "成功：文章 nurse-after-hospital＋Shorts 8lmjllL6LhQ＋音樂 Sunny Travel（處理中）；另補 lSYP5WYHIok 音樂（12/21 沒存到）",
-  "2026-12-22 12:00": "成功：文章 flight-attendant-after-leaving＋Shorts zc03OyDDSe4＋音樂 My Dog Is Happy（已看到處理中）"
+  "2026-12-22 12:00": "成功：文章 flight-attendant-after-leaving＋Shorts zc03OyDDSe4＋音樂 My Dog Is Happy（已看到處理中）",
+  "2026-12-22 15:00": "12:00 已成功，不補跑；只更新數字：YT 留言 0、各片 444/1/228/92/17、空服員篇已在索引佇列"
  },
  "log": [
   {
@@ -748,6 +773,22 @@
     "全職媽媽 228 次、護理師 90 次、退休老師 0：離職題持續有量，今天接空服員離職",
     "選擇觀看率 F 14.0% > D 7.8%（D 未滿 24 小時）：先不判，12/24 再比"
    ]
+  },
+  {
+   "d": "2026-12-22 15:00",
+   "done": [
+    "確認 12:00 成功（文章 raw 200、sitemap 已含）",
+    "YT 留言 0",
+    "各片觀看 444/1/228/92/17",
+    "空服員篇已要求建立索引（queue 清空）"
+   ],
+   "stuck": [
+    "造訪計數白名單沒有 onebook"
+   ],
+   "next": [
+    "12/24 比較 F 與 D 選擇觀看率"
+   ],
+   "fix": []
   }
  ]
 }
