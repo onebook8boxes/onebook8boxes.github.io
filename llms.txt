@@ -1,7 +1,9 @@
 # 一人一本 One Person, One Book
-> 30 分鐘訪談，變成一頁網頁書。每本書八格：代表作、經歷、學歷、難關、現在做什麼、能給什麼、想認識誰、我相信什麼。手機一頁看完，用來交換技能與資源。
+> 用八格寫完一個人：代表作、經歷、學歷、難關、現在做什麼、能給什麼、想認識誰、相信什麼。5 分鐘做好一頁書，手機一頁看完，用一條連結分享，用來交換技能與資源。免費、不用註冊；書的內容放在分享連結裡，不存在伺服器。
+> One Person, One Book (English: https://onebook8boxes.github.io/): sum a person up in 8 boxes (best work, career, education, toughest moment, what I do, what I offer, who I'm looking for, what I believe). A one-page book made in about 5 minutes and shared as a single link, for swapping skills and resources. Free, no sign-up; the book lives inside the share link, not on a server.
 
-- 首頁（書牆）：https://onebook8boxes.github.io/
+- 中文首頁（書牆）：https://onebook8boxes.github.io/tw
+- English home: https://onebook8boxes.github.io/
 - 隱私：https://onebook8boxes.github.io/privacy.html
 - 文章｜退休老師可以做什麼？除了代課，還有 3 件事可能變現：https://onebook8boxes.github.io/a/retired-teacher.html
 - 文章｜全職媽媽可以做的工作有哪些？3 件事可能變現，不是寫履歷：https://onebook8boxes.github.io/a/full-time-mom.html
