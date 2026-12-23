@@ -817,7 +817,7 @@ if(!hasMe())L.splice(innerWidth<600?7:12,0,{me:1});
 const k=Math.max(.75,Math.min(1.5,rh/110)),en=LANG=='en';let html='',row=[],x=0,r0=0,shown=0,i=0;SEED=7;
 const sw=p=>p.me?Math.round(40*k):p.gen?(rnd()<.14?Math.round(ri(20,25)*k):Math.round(ri(8,16)*k)):Math.round(ri(26,32)*k);
 for(;i<L.length&&r0<rows;i++){const p=L[i],ww=sw(p);if(x+ww+2>W){html+=`<div class="shelf">${row.join('')}</div>`;row=[];x=0;r0++;if(r0>=rows)break}
-const d=Math.min(i*3,1400);if(p.me){const s=t('下一本是你','You’re next');row.push(`<button class="sp me" style="--w:${ww}px;--h:100%;--fs:${Math.round(en?Math.min(ww*.42,(rh-26)/(s.length*.6)):ww*.5)}px;animation-delay:${d}ms" data-go="b-me"><b>${s}</b></button>`)}
+const d=Math.min(i*3,1400);if(p.me){const s=t('下一本是你','Your turn');row.push(`<button class="sp me" style="--w:${ww}px;--h:100%;--fs:${Math.round(en?Math.min(ww*.42,(rh-26)/(s.length*.6)):ww*.5)}px;animation-delay:${d}ms" data-go="b-me"><b>${s}</b></button>`)}
 else{const st=stOf(p),hit=f<0||p.give.some(g=>g[0]==f),[c,tc]=COL[p.c],h=p.gen?p.h:Math.max(p.h||100,86),ti=p.title||p.name||'',fs=Math.round(/^[\x00-\xff]*$/.test(ti)?Math.max(9,Math.min(ww*.5,(rh*h/100-14)/(Math.max(ti.length,1)*.56))):Math.min(ww*.62,rh*.12)),tilt=p.gen&&rnd()<.012;
 row.push(`<button class="sp ${isStar(p)?'star':''} ${f<0?'':hit?'up':'down'} ${st=='18'&&!S.adult?'adult':''} ${tilt?'tilt':''}" style="--c:${c};--t:${tc};--w:${ww}px;--h:${h}%;--fs:${fs}px;animation-delay:${d}ms" data-a="open" data-id="${p.id}" aria-label="${E(p.name+t('，',', ')+ti)}">${st=='18'?'<span class="b18">18</span>':''}${ww>=19?`<b>${E(ti)}</b>`:''}</button>`)}
 x+=ww+2;shown++}
