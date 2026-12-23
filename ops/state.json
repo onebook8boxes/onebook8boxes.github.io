@@ -216,6 +216,51 @@
    "chose_pct": 22.4,
    "avg_view_pct": 62,
    "music_check_1223_noon": "編輯器音訊列為連續波形（已合併，無歌名顯示），判定 My Dog Is Happy 已生效"
+  },
+  {
+   "d": "2026-12-23",
+   "id": "l5xs_cN5-yE",
+   "url": "https://youtube.com/shorts/l5xs_cN5-yE",
+   "topic": "工程師轉職",
+   "bg": "F 敘事插畫（夜晚工廠辦公室）",
+   "style_note": "第0秒「工程師離職 只能轉 PM？」＋履歷變八格＋5 年、100 萬–1,000 萬、−5% 數字＋提問框",
+   "sec": 16,
+   "music": "Statement",
+   "music_status": "15:0x 已儲存，看到「編輯的影片正在處理中」",
+   "views_24h": null,
+   "views_7d": null,
+   "article": "a/engineer-career-change.html",
+   "lang": "中文（台灣）",
+   "tags": [
+    "工程師轉職",
+    "工程師離職",
+    "營業秘密",
+    "轉職",
+    "一人一本"
+   ],
+   "title": "工程師轉職可以做什麼？離職前先分清楚哪些不能帶走 #工程師 #轉職 #shorts",
+   "made_for_kids": false,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "miss": [
+     {
+      "n": 5,
+      "why": "發布時著作權檢查還在『檢查中』，未看到『未發現任何問題』"
+     },
+     {
+      "n": 7,
+      "why": "排程無人值守，上片後未停留 10 分鐘互動；頻道無留言可回"
+     }
+    ]
+   },
+   "note": "12:00 撞每日上傳上限，15:00 那趟補傳（Studio 頁面 fetch repo raw 檔上傳）",
+   "views": {}
   }
  ],
  "articles": [
@@ -448,8 +493,8 @@
    "url": "https://onebook8boxes.github.io/a/engineer-career-change.html",
    "title": "工程師轉職可以做什麼？離職後 3 件事可能變現，先分清楚哪些不能帶走",
    "kw": "工程師轉職／工程師離職／離職 營業秘密",
-   "short": null,
-   "short_status": "未上傳：YouTube 顯示已達每日上傳數量上限，影片檔在 ops/onebook_short6_engineer.mp4",
+   "short": "https://youtube.com/shorts/l5xs_cN5-yE",
+   "short_status": "12/23 15:00 補傳公開",
    "impr": null,
    "clicks": null,
    "pos": null,
@@ -693,6 +738,30 @@
    },
    "site_visits": null,
    "site_visits_note": "共用計數白名單仍沒有 onebook（待加）"
+  },
+  "2026-12-23 15:00": {
+   "asof": "2026-12-23 15:10 台北",
+   "gsc": {
+    "impr_28d": 1,
+    "clicks_28d": 0,
+    "pos": 2,
+    "data_to": "2026-12-21"
+   },
+   "yt": {
+    "views_by_video": {
+     "FJuhYilYgBM": 446,
+     "-RfFx6Q_Jio": 0,
+     "lSYP5WYHIok": 227,
+     "8lmjllL6LhQ": 93,
+     "zc03OyDDSe4": 295,
+     "l5xs_cN5-yE": 0
+    },
+    "comments": 0,
+    "subs": null,
+    "subs_note": "本趟未讀，12:00 為 1"
+   },
+   "site_visits": null,
+   "site_visits_note": "共用計數白名單仍沒有 onebook（待加）"
   }
  },
  "interactions": {
@@ -748,6 +817,12 @@
    "v": "zc03OyDDSe4",
    "m": "My Dog Is Happy",
    "style": "輕快器樂"
+  },
+  {
+   "d": "2026-12-23",
+   "v": "l5xs_cN5-yE",
+   "m": "Statement",
+   "style": "輕快器樂"
   }
  ],
  "music_missing": 0,
@@ -799,34 +874,15 @@
    "views": null
   }
  ],
- "queue": [
-  {
-   "d": "2026-12-23",
-   "type": "upload_short",
-   "file": "ops/onebook_short6_engineer.mp4",
-   "why": "YouTube 已達每日上傳數量上限（12/23 12:2x），24 小時後可再傳；不要按『驗證』",
-   "title": "工程師轉職可以做什麼？離職前先分清楚哪些不能帶走 #工程師 #轉職 #shorts",
-   "desc_first_line": "文章與八格小工具：https://onebook8boxes.github.io/a/engineer-career-change.html",
-   "tags": [
-    "工程師轉職",
-    "工程師離職",
-    "營業秘密",
-    "轉職",
-    "一人一本"
-   ],
-   "made_for_kids": false,
-   "bg": "F 敘事插畫（夜晚工廠辦公室）",
-   "music_todo": true,
-   "earliest": "2026-12-24 12:20 台北"
-  }
- ],
+ "queue": [],
  "run": {
   "2026-12-21": "成功：文章＋Shorts＋音樂（Summer Smile）",
   "2026-12-21 12:00": "成功：文章 full-time-mom＋Shorts lSYP5WYHIok＋音樂 Spring In My Step（已看到處理中）",
   "2026-12-22": "成功：文章 nurse-after-hospital＋Shorts 8lmjllL6LhQ＋音樂 Sunny Travel（處理中）；另補 lSYP5WYHIok 音樂（12/21 沒存到）",
   "2026-12-22 12:00": "成功：文章 flight-attendant-after-leaving＋Shorts zc03OyDDSe4＋音樂 My Dog Is Happy（已看到處理中）",
   "2026-12-22 15:00": "12:00 已成功，不補跑；只更新數字：YT 留言 0、各片 444/1/228/92/17、空服員篇已在索引佇列",
-  "2026-12-23 12:00": "沒成功：文章 engineer-career-change 已上線；Shorts 已做好但 YouTube 顯示『已達每日上傳數量上限』，未上傳（影片檔放 ops/，24 小時後再傳）；音樂沒得加"
+  "2026-12-23 12:00": "沒成功：文章 engineer-career-change 已上線；Shorts 已做好但 YouTube 顯示『已達每日上傳數量上限』，未上傳（影片檔放 ops/，24 小時後再傳）；音樂沒得加",
+  "2026-12-23 15:00": "補跑成功：Shorts l5xs_cN5-yE 已公開＋音樂 Statement（看到處理中）；文章 12:00 已上線 → 今天三件齊"
  },
  "log": [
   {
@@ -963,6 +1019,26 @@
    "fix": [
     "空服員 22 小時 306 次、選擇觀看 22.4%（D 手機畫面）> 全職媽媽 14.0%（F）> 護理師 7.8%（D）：『X 離職後可以做什麼？不只 Y』標題持續有量，今天接工程師轉職",
     "D 型目前 22.4% 與 7.8% 各一支，F 14.0%/15.5%，差異來自題目還是背景未定，12/24 再比"
+   ]
+  },
+  {
+   "d": "2026-12-23 15:00",
+   "done": [
+    "YT 留言 0",
+    "上傳上限已解除，補傳工程師 Shorts l5xs_cN5-yE 公開、非兒童、5 個標籤",
+    "音樂 Statement 已儲存（處理中）",
+    "GSC 仍到 12/21：28 天曝光 1、點擊 0",
+    "各片 446/295/227/93/0"
+   ],
+   "stuck": [
+    "造訪計數白名單沒有 onebook"
+   ],
+   "next": [
+    "12/24 12:00 開頭確認 l5xs_cN5-yE 音訊列與著作權檢查",
+    "12/24 sitemap 若仍無法擷取就重送"
+   ],
+   "fix": [
+    "上傳上限不一定要等 24 小時：12:2x 撞上限，15:0x 已可上傳"
    ]
   }
  ]
