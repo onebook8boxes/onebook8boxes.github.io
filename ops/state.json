@@ -266,7 +266,8 @@
    },
    "note": "12:00 撞每日上傳上限，15:00 那趟補傳（Studio 頁面 fetch repo raw 檔上傳）",
    "views": {
-    "2026-12-24 12:00": 131
+    "2026-12-24 12:00": 131,
+    "2026-12-24 16:15": 133
    },
    "chose_pct": 16.1,
    "music_check_1224_noon": "編輯器音訊列為連續波形（已合併，無歌名顯示），原片只有 3 聲音效，判定 Statement 已生效"
@@ -313,7 +314,9 @@
     ],
     "note": "上傳後已補『影片標題和說明的語言＝中文（台灣）』（已儲存變更）"
    },
-   "views": {}
+   "views": {
+    "2026-12-24 16:15": 0
+   }
   }
  ],
  "articles": [
@@ -860,6 +863,31 @@
    },
    "site_visits": null,
    "site_visits_note": "共用計數白名單仍沒有 onebook（待加）"
+  },
+  "2026-12-24 15:00": {
+   "asof": "2026-12-24 16:15 台北",
+   "gsc": {
+    "note": "本趟未重讀（12:00 已讀，資料到 12/22）"
+   },
+   "yt": {
+    "subs": 1,
+    "videos": 7,
+    "views_by_video": {
+     "FJuhYilYgBM": 446,
+     "-RfFx6Q_Jio": 0,
+     "lSYP5WYHIok": 227,
+     "8lmjllL6LhQ": 95,
+     "zc03OyDDSe4": 298,
+     "l5xs_cN5-yE": 133,
+     "MH-NFinHss0": 0
+    },
+    "total_views": 1199,
+    "source": "頻道公開頁 /shorts（Studio 未切換：共用帳號正被其他頻道排程使用）",
+    "comments": null,
+    "comments_note": "未檢查"
+   },
+   "site_visits": null,
+   "site_visits_note": "共用計數白名單仍沒有 onebook（待加）"
   }
  },
  "interactions": {
@@ -1012,7 +1040,8 @@
   "2026-12-22 15:00": "12:00 已成功，不補跑；只更新數字：YT 留言 0、各片 444/1/228/92/17、空服員篇已在索引佇列",
   "2026-12-23 12:00": "沒成功：文章 engineer-career-change 已上線；Shorts 已做好但 YouTube 顯示『已達每日上傳數量上限』，未上傳（影片檔放 ops/，24 小時後再傳）；音樂沒得加",
   "2026-12-23 15:00": "補跑成功：Shorts l5xs_cN5-yE 已公開＋音樂 Statement（看到處理中）；文章 12:00 已上線 → 今天三件齊",
-  "2026-12-24 12:00": "成功：SEO（B 類）查過不用改——文章與 /tw 都還沒被 Google 收錄，原因是 sitemap 仍無法擷取、Google 還沒發現，照規則不改標題；要求索引依第四十節暫緩、已記 queue、IndexNow 已送 / 與 /tw；Shorts MH-NFinHss0（銀行員）已公開＋音樂 Mr. Sunny Face（看到處理中）"
+  "2026-12-24 12:00": "成功：SEO（B 類）查過不用改——文章與 /tw 都還沒被 Google 收錄，原因是 sitemap 仍無法擷取、Google 還沒發現，照規則不改標題；要求索引依第四十節暫緩、已記 queue、IndexNow 已送 / 與 /tw；Shorts MH-NFinHss0（銀行員）已公開＋音樂 Mr. Sunny Face（看到處理中）",
+  "2026-12-24 15:00": "12:00 已成功，不補跑；只更新數字（公開頁）：各片 446/0/227/95/298/133/0、訂閱 1；MH-NFinHss0 已公開、公開頁觀看尚 0"
  },
  "log": [
   {
