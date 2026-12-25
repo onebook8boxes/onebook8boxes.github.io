@@ -188,7 +188,8 @@
    "views": {
     "2026-12-22 15:00": 17,
     "2026-12-23 12:00": 294,
-    "2026-12-24 12:00": 298
+    "2026-12-24 12:00": 298,
+    "2026-12-25 11:12": 298
    },
    "views_24h": 306,
    "views_7d": null,
@@ -267,7 +268,8 @@
    "note": "12:00 撞每日上傳上限，15:00 那趟補傳（Studio 頁面 fetch repo raw 檔上傳）",
    "views": {
     "2026-12-24 12:00": 131,
-    "2026-12-24 16:15": 133
+    "2026-12-24 16:15": 133,
+    "2026-12-25 11:12": 139
    },
    "chose_pct": 16.1,
    "music_check_1224_noon": "編輯器音訊列為連續波形（已合併，無歌名顯示），原片只有 3 聲音效，判定 Statement 已生效"
@@ -282,7 +284,7 @@
    "sec": 15,
    "music": "Mr. Sunny Face",
    "music_status": "已儲存，看到「編輯的影片正在處理中」",
-   "views_24h": null,
+   "views_24h": 21,
    "views_7d": null,
    "article": null,
    "desc_link": "https://onebook8boxes.github.io/tw",
@@ -315,8 +317,32 @@
     "note": "上傳後已補『影片標題和說明的語言＝中文（台灣）』（已儲存變更）"
    },
    "views": {
-    "2026-12-24 16:15": 0
-   }
+    "2026-12-24 16:15": 0,
+    "2026-12-25 11:12": 21
+   },
+   "chose_pct": 35.0,
+   "avg_view_pct": 74,
+   "music_check_1225_noon": "編輯器音訊列整段連續波形（已合併，無歌名顯示），判定 Mr. Sunny Face 已生效；著作權聲明：未收到"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "3hFHOLFGZFI",
+   "url": "https://youtube.com/shorts/3hFHOLFGZFI",
+   "topic": "被開除也能要服務證明書",
+   "title": "被開除，還能跟老闆要服務證明書嗎？ #離職 #勞基法 #shorts",
+   "bg": "F",
+   "sec": 12,
+   "music": "Happy Mandolin",
+   "music_stop": "停在 9.0 秒",
+   "publish": "排程 2026-12-25 20:00",
+   "s5": true,
+   "hero": "hero/onebook_hero.js.txt",
+   "source": "勞動部新聞稿 2026-02-24、勞基法第 19、79 條",
+   "desc_link": "https://onebook8boxes.github.io/tw",
+   "views": {
+    "2026-12-25 11:12": 0
+   },
+   "note": "審片期第一支（對話裡做、創辦人 12/25 確認），12/25 12:00 這一趟不再做新片"
   }
  ],
  "articles": [
@@ -888,6 +914,71 @@
    },
    "site_visits": null,
    "site_visits_note": "共用計數白名單仍沒有 onebook（待加）"
+  },
+  "2026-12-25 12:00": {
+   "asof": "2026-12-25 11:10–11:25 台北",
+   "gsc": {
+    "source": "SEO 官方資料試算表（2026-12-25 04:44 更新）",
+    "impr_28d": 1,
+    "clicks_28d": 0,
+    "pos": 2,
+    "data_to": "2026-12-22",
+    "en_home": {
+     "impr": 1,
+     "clicks": 0
+    },
+    "tw": {
+     "impr": 0,
+     "clicks": 0
+    },
+    "indexed": 3,
+    "sitemap_urls": 9,
+    "indexed_pages": [
+     "/",
+     "a/engineer-career-change.html",
+     "a/nurse-after-hospital.html"
+    ],
+    "not_indexed": [
+     "/tw",
+     "a/retired-teacher.html",
+     "a/full-time-mom.html",
+     "a/flight-attendant-after-leaving.html",
+     "author.html",
+     "privacy.html"
+    ],
+    "not_indexed_reason": "Google 無法辨識的網址（還沒被發現；sitemap 從未讀取）"
+   },
+   "sitemap": "/sitemap.xml 12/23 送出，仍無法擷取、上次讀取空白（未滿 3 天，12/26 起可重送）",
+   "index_request": "/tw 要求建立索引 → 超過單日配額，停",
+   "yt": {
+    "subs": 1,
+    "videos_public": 7,
+    "scheduled": 1,
+    "views_28d": 1232,
+    "views_by_video": {
+     "FJuhYilYgBM": 449,
+     "-RfFx6Q_Jio": 0,
+     "lSYP5WYHIok": 228,
+     "8lmjllL6LhQ": 95,
+     "zc03OyDDSe4": 298,
+     "l5xs_cN5-yE": 139,
+     "MH-NFinHss0": 21,
+     "3hFHOLFGZFI": 0
+    },
+    "top3": [
+     "FJuhYilYgBM 449",
+     "zc03OyDDSe4 298",
+     "lSYP5WYHIok 228"
+    ],
+    "MH-NFinHss0": {
+     "chose_pct": 35.0,
+     "avg_view_pct": 74,
+     "views_23h": 21
+    },
+    "comments": 0
+   },
+   "site_visits": null,
+   "site_visits_note": "共用計數白名單仍沒有 onebook（待加）"
   }
  },
  "interactions": {
@@ -918,6 +1009,12 @@
    "yt_checked": "Studio 留言（未回覆）0 則，沒有人貼書的連結",
    "site": "網站沒有後端回報管道",
    "counter": "未加白名單"
+  },
+  "2026-12-25 12:00": {
+   "yt_comments": 0,
+   "yt_checked": "Studio 留言（未回覆）0 則；8 支影片留言數都是 0，沒有人貼書的連結",
+   "site": "網站沒有後端回報管道",
+   "counter": "未加白名單（後端 days 仍沒有 onebook）"
   }
  },
  "music_used": [
@@ -961,6 +1058,12 @@
    "v": "MH-NFinHss0",
    "m": "Mr. Sunny Face",
    "style": "輕快器樂"
+  },
+  {
+   "d": "2026-12-25",
+   "v": "3hFHOLFGZFI",
+   "m": "Happy Mandolin",
+   "style": "輕快器樂（停在 9.0 秒）"
   }
  ],
  "music_missing": 0,
@@ -1029,7 +1132,10 @@
     "https://onebook8boxes.github.io/tw",
     "https://onebook8boxes.github.io/a/retired-teacher.html"
    ],
-   "why": "RULES 第四十節：㗊品 4 頁送完前其他站不按要求建立索引；先記著"
+   "why": "RULES 第四十節：㗊品 4 頁送完前其他站不按要求建立索引；先記著",
+   "tries": [
+    "2026-12-25 11:2x /tw 超過單日配額"
+   ]
   }
  ],
  "run": {
@@ -1041,7 +1147,8 @@
   "2026-12-23 12:00": "沒成功：文章 engineer-career-change 已上線；Shorts 已做好但 YouTube 顯示『已達每日上傳數量上限』，未上傳（影片檔放 ops/，24 小時後再傳）；音樂沒得加",
   "2026-12-23 15:00": "補跑成功：Shorts l5xs_cN5-yE 已公開＋音樂 Statement（看到處理中）；文章 12:00 已上線 → 今天三件齊",
   "2026-12-24 12:00": "成功：SEO（B 類）查過不用改——文章與 /tw 都還沒被 Google 收錄，原因是 sitemap 仍無法擷取、Google 還沒發現，照規則不改標題；要求索引依第四十節暫緩、已記 queue、IndexNow 已送 / 與 /tw；Shorts MH-NFinHss0（銀行員）已公開＋音樂 Mr. Sunny Face（看到處理中）",
-  "2026-12-24 15:00": "12:00 已成功，不補跑；只更新數字（公開頁）：各片 446/0/227/95/298/133/0、訂閱 1；MH-NFinHss0 已公開、公開頁觀看尚 0"
+  "2026-12-24 15:00": "12:00 已成功，不補跑；只更新數字（公開頁）：各片 446/0/227/95/298/133/0、訂閱 1；MH-NFinHss0 已公開、公開頁觀看尚 0",
+  "2026-12-25 12:00": "成功（12/25 審片期）：影片＝對話做的 3hFHOLFGZFI 已排程 20:00，本趟不做新片；互動 0；數字已記；MH-NFinHss0 音樂確認；SEO B 類本週 0 頁可改（只有首頁有曝光，其餘未收錄），要求索引超過配額"
  },
  "log": [
   {
@@ -1221,6 +1328,29 @@
    ],
    "fix": [
     "工程師 21 小時 135 次、選擇觀看 16.1%（F）；D 型 22.4%／7.8%，F 14.0%／15.5%／16.1%，仍分不出背景勝負，等 12/28 判定"
+   ]
+  },
+  {
+   "d": "2026-12-25 12:00",
+   "done": [
+    "互動：YT 留言 0（8 支都 0），沒有人貼書的連結",
+    "數字：GSC 28 天曝光 1 點擊 0（資料到 12/22；英文首頁 1／/tw 0）；Google 已編入 3/9 頁（/、工程師、護理師）",
+    "YT 訂閱 1、28 天 1,232；各片 449/298/228/139/95/21/0",
+    "音樂確認：MH-NFinHss0 整段連續波形、無著作權聲明",
+    "影片：3hFHOLFGZFI（服務證明書）已排程 12/25 20:00，本趟不做新片（第四十三節）",
+    "SEO B 類：沒有『有曝光沒點擊』的舊頁可改；/tw 要求建立索引超過配額"
+   ],
+   "stuck": [
+    "造訪計數白名單沒有 onebook",
+    "要求建立索引：超過單日配額"
+   ],
+   "next": [
+    "12/26 起恢復每天 1 支（照 3hFHOLFGZFI 的 5 件事做法）",
+    "12/26 sitemap 若仍無法擷取就重送（滿 3 天）",
+    "12/26 再送 /tw、retired-teacher 要求建立索引"
+   ],
+   "fix": [
+    "銀行員 23 小時 21 次但選擇觀看 35.0%、平均 74%，是目前最高的選擇比例；量少是推薦還沒放量，不是題目差"
    ]
   }
  ],
