@@ -548,6 +548,16 @@
    "music": "Sunny Travel",
    "music_stop": "停在 9.0 秒",
    "s5": true
+  },
+  {
+   "d": "2027-01-02",
+   "id": "iQ_QJ5hy_lA",
+   "url": "https://youtube.com/shorts/iQ_QJ5hy_lA",
+   "title": "加班 50 分鐘沒滿 1 小時，加班費真的 0 元？",
+   "publish": "排程 2027-01-03 22:15",
+   "music": "Beat Your Competition",
+   "music_stop": "停在 9.0 秒",
+   "s5": true
   }
  ],
  "articles": [
@@ -1490,6 +1500,49 @@
     }
    },
    "site_visits": null
+  },
+  "2027-01-02 12:00": {
+   "asof": "2027-01-02 12:10 台北",
+   "gsc": {
+    "impr_28d": 55,
+    "clicks_28d": 1,
+    "pos": 8.0,
+    "data_to": "2026-12-31",
+    "pages": {
+     "nurse-after-hospital": {
+      "impr": 30,
+      "clicks": 1,
+      "pos": 9.4
+     },
+     "retired-teacher": {
+      "impr": 16,
+      "clicks": 0,
+      "pos": 5.8
+     },
+     "engineer-career-change": {
+      "impr": 7,
+      "clicks": 0,
+      "pos": 8.6
+     },
+     "/": {
+      "impr": 2,
+      "clicks": 0,
+      "pos": 2.5
+     }
+    }
+   },
+   "yt": {
+    "subs": 6,
+    "views_by_video": {
+     "8iz73D0T1qM": 107,
+     "MD-6iDSZ-jY": 1127,
+     "rXFVluNZITc": 1486,
+     "5DPvqWTWwIk": 1242,
+     "pANAhY4qITk": 1583,
+     "51ULhfLQ_Mo": 1250
+    }
+   },
+   "site_visits": null
   }
  },
  "interactions": {
@@ -1559,6 +1612,11 @@
   "2027-01-01 12:00": {
    "yt_comments": 0,
    "yt_checked": "Studio 留言（未回覆）0 則，沒有人貼書的連結",
+   "site": "網站沒有後端回報管道"
+  },
+  "2027-01-02 12:00": {
+   "yt_comments": 0,
+   "yt_checked": "Studio 內容清單最近 8 支留言數都是 0，沒有人貼書的連結",
    "site": "網站沒有後端回報管道"
   }
  },
@@ -1657,6 +1715,12 @@
    "v": "WY8Cm4XyW_I",
    "m": "Sunny Travel",
    "style": "開頭空白剪掉，停在 9.0 秒"
+  },
+  {
+   "d": "2027-01-02",
+   "v": "iQ_QJ5hy_lA",
+   "m": "Beat Your Competition",
+   "style": "停在 9.0 秒"
   }
  ],
  "music_missing": 0,
@@ -1745,7 +1809,8 @@
   "2026-12-29 15:00": "補跑成功：12:03 斷線漏掉的都補——rXFVluNZITc 加音樂 Rain Fuse（看到處理中）；SEO B 類改退休老師篇（本週第 1 頁）",
   "2026-12-30 12:00": "成功：Shorts MD-6iDSZ-jY（試用期資遣費）排 12/31 22:15＋音樂 Statement（重開編輯器看過波形）；沒有改頁：有曝光的 3 篇都在 14 天內改過，/tw 仍是「Google 無法辨識的網址」，要求建立索引超過單日配額",
   "2026-12-31 15:00": "補跑成功：11:58 斷線沒傳的 Shorts 8iz73D0T1qM（訓練 0 元、離職賠 10 萬）排 1/1 22:15＋音樂 Eyes of Glory（看過波形）；沒有改頁：有曝光的 3 篇都在 14 天內改過，SEO 官方資料還是 12/30 那份",
-  "2027-01-01 12:00": "成功：Shorts WY8Cm4XyW_I（離職預告 90 天對 20 天）排 1/2 22:15＋音樂 Sunny Travel（看過波形）；沒有改頁：有曝光的 3 篇都在 14 天內改過"
+  "2027-01-01 12:00": "成功：Shorts WY8Cm4XyW_I（離職預告 90 天對 20 天）排 1/2 22:15＋音樂 Sunny Travel（看過波形）；沒有改頁：有曝光的 3 篇都在 14 天內改過",
+  "2027-01-02 12:00": "成功：Shorts iQ_QJ5hy_lA（加班 50 分鐘 0 元）排 1/3 22:15＋音樂 Beat Your Competition（看過波形）；沒有改頁：有曝光的 3 篇都在 14 天內改過"
  },
  "log": [
   {
@@ -2089,6 +2154,24 @@
    "next": [
     "1/2 再送 /tw",
     "護理師篇 1/9 滿 14 天再改"
+   ],
+   "fix": [
+    "照檢討只換題目"
+   ]
+  },
+  {
+   "d": "2027-01-02 12:00",
+   "done": [
+    "Shorts iQ_QJ5hy_lA 排定",
+    "數字更新：Google 28 天曝光 55、點擊 1（資料到 12/31）"
+   ],
+   "stuck": [
+    "要求建立索引：同一個 Google 帳號今天單日配額已滿，/tw 沒有送"
+   ],
+   "next": [
+    "1/3 再送 /tw",
+    "護理師篇 1/9 滿 14 天再改",
+    "「0 元訓練賠 10 萬」約 14 小時只有 107 次，滿 20 小時再看"
    ],
    "fix": [
     "照檢討只換題目"
