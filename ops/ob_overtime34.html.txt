@@ -1,0 +1,36 @@
+<!DOCTYPE html><meta charset="utf-8"><body style="margin:0"><canvas id="c" width="720" height="1280"></canvas><script src="lib.js"></script><script src="obhero.js"></script><script>
+const O='#0b0905',SK='#f2b98d';
+const room=(g,dim=0)=>{const G=x.createLinearGradient(0,0,0,H);G.addColorStop(0,'#0f6b70');G.addColorStop(1,'#083a44');x.fillStyle=G;x.fillRect(0,0,W,H);
+ x.fillStyle='#ff9f5a';x.fillRect(0,300,W,300);x.fillStyle='#ffc07a';x.beginPath();x.arc(360,600,210,Math.PI,0);x.fill();
+ x.fillStyle='#7b3a3f';for(const[a,w,h]of[[0,70,120],[78,60,190],[146,84,90],[470,76,150],[556,62,220],[626,94,110]])x.fillRect(a,600-h,w,h);
+ x.fillStyle='#ffe28a';for(let i=0;i<26;i++)x.fillRect([14,40,92,116,160,192,484,514,570,594,640,672][i%12],430+((i*37)%150)+(i%12==4||i%12==5||i%12==0||i%12==1||i>9?60:0)>585?560:(430+((i*37)%150)+60),14,16);
+ x.fillStyle='#0b0905';for(const X of[0,236,476,712])x.fillRect(X,300,8,300);x.fillRect(0,296,W,8);
+ x.fillStyle='#062a32';x.fillRect(0,862,W,H-862);x.fillStyle='#d8fff6';x.fillRect(0,850,W,14);
+ if(dim){x.fillStyle=`rgba(4,20,26,${dim})`;x.fillRect(0,0,W,H)}};
+const man=(X,Y,col,face,look,g,boss)=>{x.save();x.translate(X,Y);x.lineJoin='round';x.lineWidth=9;x.strokeStyle=O;
+ RR(-88,-120,176,250,56,col,O,9);if(boss){x.beginPath();x.moveTo(-26,-118);x.lineTo(0,-60);x.lineTo(26,-118);x.closePath();x.fillStyle='#fff';x.fill();x.beginPath();x.moveTo(-9,-104);x.lineTo(9,-104);x.lineTo(13,-30);x.lineTo(0,-14);x.lineTo(-13,-30);x.closePath();x.fillStyle=RD;x.fill()}
+ x.translate(0,Math.sin(g*(boss?9:4))*3);x.beginPath();x.arc(0,-190,76,0,7);x.fillStyle=SK;x.fill();x.lineWidth=9;x.stroke();
+ x.beginPath();if(boss){x.arc(0,-196,78,Math.PI*1.02,Math.PI*1.98);x.quadraticCurveTo(0,-226,-78,-200)}else{x.arc(0,-200,79,Math.PI*.96,Math.PI*2.04);x.lineTo(44,-222);x.lineTo(14,-204);x.lineTo(-20,-226);x.closePath()}x.fillStyle=boss?'#8c8f98':'#2a1a10';x.fill();x.lineWidth=7;x.stroke();
+ for(const k of[-1,1]){x.beginPath();x.arc(k*27+look*8,-182,face=='shock'?14:9,0,7);x.fillStyle=face=='shock'?'#fff':O;x.fill();if(face=='shock'){x.lineWidth=5;x.stroke();x.beginPath();x.arc(k*27+look*8,-182,5,0,7);x.fillStyle=O;x.fill()}
+  if(face=='mad'){x.beginPath();x.moveTo(k*46,-218);x.lineTo(k*12,-200);x.lineWidth=11;x.stroke()}if(face=='sad'){x.beginPath();x.moveTo(k*46,-200);x.lineTo(k*14,-212);x.lineWidth=8;x.stroke()}}
+ x.beginPath();if(face=='mad'){RR(-24,-154,48,22+Math.abs(Math.sin(g*13))*12,8,'#5a0d12',O,6)}else if(face=='shock'){x.ellipse(0,-140,13,16,0,0,7);x.fillStyle='#5a0d12';x.fill()}else if(face=='happy'){x.moveTo(-24,-150);x.quadraticCurveTo(0,-122,24,-150);x.lineWidth=8;x.stroke()}else{x.moveTo(-20,-136);x.quadraticCurveTo(0,-154,20,-136);x.lineWidth=8;x.stroke()}
+ x.restore()};
+const doc=(X,Y,s,r)=>{x.save();x.translate(X,Y);x.rotate(r);x.scale(s,s);RR(-150,-150,300,300,10,'#fff',O,8);T('打卡紀錄',0,-108,44,'#14110a',{st:0});x.fillStyle='#c9ccd6';x.fillRect(-118,-76,236,6);T('加班 50 分鐘',0,-30,46,'#14110a',{st:0,max:270});T('加班費',0,32,44,'#14110a',{st:0});T('0 元',0,102,92,RD,{st:0,max:280});x.restore()};
+const stamp=(X,Y,s,r)=>{doc(X,Y,1,0);x.save();x.translate(X,Y);x.rotate(r);x.scale(s,s);RR(-150,-58,300,116,14,'rgba(255,255,255,.93)',RD,12);T('這樣違法',0,3,70,RD,{st:0,max:270});x.restore()};
+const pill=(X,l,s,on,col)=>{RR(X-160,792,320,96,26,on?col:'#0b0905',on?'#fff':YL,7);T(l,X-112,842,60,on?'#fff':YL,{st:0});T(s,X+34,842,52,'#fff',{st:0,max:220})};
+const foot=(b)=>{T('示意：月薪 36,000 ÷ 30 ÷ 8 ＝ 每小時 150 元；150 × 4/3 × 50/60 ≒ 167 元',W/2,1212,22,'#d8fff6',{st:0,max:690});T('勞基法第 24 條・勞動部 2023-08-25 新聞稿與函釋・查閱 2027-01-02',W/2,1244,22,'#d8fff6',{st:0,max:690})};
+const duo=(g,a,b)=>{man(150,735,'#3c4a66',a,.7,g,1);man(570,735,'#2f9e8a',b,-.7,g,0)};
+const say=(a,b)=>{T(a,470,990,70,'#fff',{max:430});T(b,470,1072,70,YL,{max:430})};
+const pp=(t)=>{pill(185,'A','0 元',t=='a','#55607e');pill(535,'B','要給',t=='b'||t=='B',t=='B'?'#13804a':'#55607e')};
+const s0=(t,g)=>{room(g);T('加班 50 分鐘',W/2,98,104,'#fff',{max:680});T('加班費 0 元？',W/2,216,118,YL,{s:1+.015*Math.sin(t*18),max:680});duo(g,'mad','sad');doc(360,560,1,.04*Math.sin(t*5));pp('');obhero(135,1030,.86,g,'calm',.5,-1);say('你猜','A 還是 B？');foot()};
+const s1=(t,g)=>{room(g,.25);const k=Math.max(1,3-Math.floor(t/.65));T(String(k),W/2,165,235,YL,{s:mix(1.35,1,eo((t%.65)/.25))});duo(g,'mad','sad');doc(360,560,1,0);pp(Math.floor(t/.32)%2?'b':'a');obhero(135,1030,.86,g,'calm',Math.sin(t*9),-1);say('沒滿 1 小時','就不算？');foot()};
+const s2=(t,g)=>{room(g);T('B！要給 167 元',W/2,100,124,'#5ff0a0',{s:bk(t/.2),max:690});if(t>.4)T('加班費要算到「分鐘」',W/2,222,60,'#fff',{s:bk((t-.4)/.2),max:680});duo(g,'shock','happy');stamp(360,560,mix(1.9,1,eo(t/.25)),-.14);pp('B');obhero(135,1030,.86,g,'shock',.4,0);if(t<2.1)say('月薪 3 萬 6','167 元');else say('公司又說','你沒填單？');spark(360,560,t,34,640,[YL,'#fff','#5ff0a0']);flash(t);foot()};
+const s3=(t,g)=>{room(g,.62);T('沒填加班單',W/2,98,104,'#fff',{s:bk(t/.2),max:680});T('也要給！',W/2,222,128,'#5ff0a0',{s:bk((t-.08)/.2),max:680});
+ const z=mix(1.2,1,eo(t/.28));x.save();x.translate(W/2,590);x.scale(z,z);RR(-306,-265,612,530,16,'#fff',O,10);T('公司用這句不給錢',0,-208,52,'#14110a',{st:0,max:560});
+ RR(-276,-150,552,150,16,'#ffe3e6',RD,7);T('「你沒申請加班」',0,-75,62,RD,{st:0,max:520});
+ RR(-276,24,552,150,16,'#dff7e8','#13804a',7);T('真的有加班',0,66,54,'#14110a',{st:0,max:520});T('就不能拿這個不付',0,130,54,'#13804a',{st:0,max:520});
+ T('打卡紀錄自己留一份',0,220,44,'#14110a',{st:0,max:560});x.restore();
+ obhero(135,1030,.86,g,'point',.4,-1);if(t>.4){const u=bk((t-.4)/.2);x.save();x.translate(480,1000);x.scale(u,u);RR(-212,-62,424,124,28,YL,O,8);T('傳給常加班的人',0,2,54,'#14110a',{st:0,max:380});x.restore()}
+ if(t>.75)T('點頭像，首頁有連結',470,1112,46,'#fff',{s:bk((t-.75)/.2),max:420});foot();flash(t,.1)};
+SC=[[0,s0],[3.4,s1],[5.35,s2],[9.4,s3]];window.LEN=12;window.HITS=[[5.35,1],[7.45,.35],[9.4,.75]];window.STOP=9;
+</script>
